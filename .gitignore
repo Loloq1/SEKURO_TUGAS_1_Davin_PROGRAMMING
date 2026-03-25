@@ -1,0 +1,9 @@
+Zone.Identifier
+*Zone.Identifier
+build/
+install/
+log/
+bin/
+*.exe
+a.out
+*.mp4
